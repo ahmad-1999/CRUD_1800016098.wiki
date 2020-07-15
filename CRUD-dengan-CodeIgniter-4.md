@@ -12,3 +12,21 @@ Menambahkan alert untuk melakukan peringatan apakah ingin menghapus data yang di
 4. Membuat file dalam folder Views dengan nama tambah.php, agar dapat masuk ke halaman tambah data dengan kode seperti dibawah ini : ![Untitled](https://user-images.githubusercontent.com/62317026/87517434-0c846f80-c6a9-11ea-871b-308835c554ff.png)
 
 5. Membuat file dalam folder Views dengan nama editdata.php untuk masuk ke halaman edit dengan kode seperti dibawah ini : ![Untitled](https://user-images.githubusercontent.com/62317026/87517921-c5e34500-c6a9-11ea-875b-7d297ddc4c8e.png)
+
+Maka akan menghasilkan output seperti di bawah ini : 
+
+![Untitled](https://user-images.githubusercontent.com/62317026/87518714-d47e2c00-c6aa-11ea-8897-ea461e6e41da.png) 
+Dengan menambahkan alert jika username dan password belum terdaftar.
+
+![Untitled](https://user-images.githubusercontent.com/62317026/87519213-7c93f500-c6ab-11ea-8ec2-c9549471b293.png)
+
+![Untitled](https://user-images.githubusercontent.com/62317026/87519327-a3eac200-c6ab-11ea-8539-5ab49e9dd9cc.png)
+
+![Untitled](https://user-images.githubusercontent.com/62317026/87519463-d5fc2400-c6ab-11ea-9ada-8c6dcef005e4.png) ![Untitled](https://user-images.githubusercontent.com/62317026/87519592-09d74980-c6ac-11ea-82b8-b51643f1b816.png) 
+Data sudah ditambahkan
+
+![Untitled](https://user-images.githubusercontent.com/62317026/87519762-3f7c3280-c6ac-11ea-9b8d-1fa8c8e822e2.png) ![Untitled](https://user-images.githubusercontent.com/62317026/87519842-591d7a00-c6ac-11ea-87ba-1d9d10bf3715.png)
+Data sudah diedit
+
+
+
