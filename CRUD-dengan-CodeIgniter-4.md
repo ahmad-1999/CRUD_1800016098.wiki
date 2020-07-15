@@ -1,0 +1,7 @@
+Melanjutkan Pertemuan sebelum dengan membuat form login dan sekarang membuat CRUD dan di gabungkan dengan form login. Sebelum melanjutkan dengan menggabungkan form login, harus menambahkan tabel dalam data base yang sama seperti dibawah ini: ![Untitled](https://user-images.githubusercontent.com/62317026/87511024-de019700-c69e-11ea-8e0f-4548fa261e0a.png)
+
+Langkah - langkah membuat CRUD :
+
+1. Membuat fungsi untuk menampilkan data, dengan file baru M_update.php dalam folder Models untuk menampung fungsi get_user untuk mengambil data dalam database dengan menginisialisasi id_us, saveUser untuk menyimpan data yang sudah di edit atau ditambahkan, deleteUser untuk menghapus data dan updateUser untuk melakukan tambah data. Maka dengan skrip seperti dibawah ini : ![Untitled](https://user-images.githubusercontent.com/62317026/87513632-38045b80-c6a3-11ea-9fb3-0ec6b182a5e7.png)
+
+2. Kemudian bagian Controllers menambahkan fungsi indek untuk menampilkan halaman user_dasbor dan melihat apakah sudah login atau belum, fungsi tambahdata untuk menampilkan halaman menambahkan data, fungsi save untuk menyimpan data di database, fungsi delete untuk menghapus susui id dalam database, fungsi edit untuk mengubah data yang sudah ada dengan memanggila id data dalam data base, fungsi updateData untuk mnambhakan data dengan menyesuikan kolom dalam tabel database : ![Untitled](https://user-images.githubusercontent.com/62317026/87514965-4b182b00-c6a5-11ea-981b-c9fa0c27c64b.png) 
